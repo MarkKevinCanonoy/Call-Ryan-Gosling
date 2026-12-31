@@ -46,10 +46,14 @@ If you are familiar with **[ani-cli](https://github.com/pystardust/ani-cli)** on
 
 ## Screenshots
 
-<!-- Upload screenshots from your phone into docs/screenshots/ with these filenames -->
-| Home | Search & Moods | Anime Details | Fullscreen Player |
-| :---: | :---: | :---: | :---: |
-| <img src="docs/screenshots/home.png" alt="Home screen" width="180" /> | <img src="docs/screenshots/search.png" alt="Search screen" width="180" /> | <img src="docs/screenshots/detail.png" alt="Anime detail screen" width="180" /> | <img src="docs/screenshots/player.png" alt="Video player" width="180" /> |
+| Home | Search & Moods | Anime Details |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/home.png" alt="Home screen" width="220" /> | <img src="docs/screenshots/search.png" alt="Search screen" width="220" /> | <img src="docs/screenshots/detail.png" alt="Anime detail screen" width="220" /> |
+
+<p align="center">
+  <strong>Fullscreen Landscape Player (with live white buffer line &amp; Auto CC)</strong><br /><br />
+  <img src="docs/screenshots/player.png" alt="Fullscreen landscape video player" width="680" />
+</p>
 
 ---
 
