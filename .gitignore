@@ -1,0 +1,54 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication & obfuscation
+app.*.symbols
+app.*.map.json
+
+# Android Studio build artifacts & local APKs
+/android/app/debug
+/android/app/profile
+/android/app/release
+*.apk
+
+# Widget Preview related
+.widget_preview/
+
+# Markdown files (keep README.md only)
+*.md
+!README.md
+
+# Personal & custom app images (keep docs/ README screenshots & banner)
+/*.jpg
+/*.jpeg
+/*.png
+assets/icon/
+android/app/src/main/res/drawable-*/ic_launcher_foreground.png
+android/app/src/main/res/mipmap-*/ic_launcher.png
