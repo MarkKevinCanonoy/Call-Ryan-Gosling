@@ -32,13 +32,13 @@ If you are familiar with **[ani-cli](https://github.com/pystardust/ani-cli)** on
 ## Features
 
 - **Dub & Sub Support:** Switch between English Dub and Japanese Sub with one tap (defaults to Dub).
-- **Automatic English Subtitles (Auto CC):** Automatically finds matching English Closed Captions for Dub episodes via OpenSubtitles, with automatic `.vtt` fallback and support for loading your own `.srt` / `.vtt` / `.ass` subtitle files (including whole-season folders).
+- **Automatic English Subtitles (Auto CC):** Automatically loads matching English subtitles for both **Dub** and **Sub** (with OpenSubtitles fallback if a stream subtitle is missing), plus manual search, loading your own `.srt` / `.vtt` / `.ass` files (including whole-season folders), live sync offset (`-2.0s` to `+2.0s`), and adjustable **subtitle size**.
 - **Built-in `libmpv` Video Player:** Uses the same video engine as `mpv` on PC, right inside the app:
   - Full-episode caching ahead with a live white buffer line on the progress bar
-  - Double-tap left/right to seek `±10s`
-  - One-tap **`+85s Intro`** skip and **`Next Episode`** button
-  - **`Fit` / `Fill`** screen toggle for tall `20.5:9` phones
-  - Live subtitle sync offset (`-2.0s` to `+2.0s`) and **Safe HW / Software** decoder switcher
+  - Double-tap left/right to seek `±10s` and tap the screen to show or hide controls immediately
+  - **Floating mini-player:** Press Back while watching to shrink the episode into a bottom pill so you can browse and jump right back in (or tap `×` to close)
+  - One-tap **`Next Episode`** button and **`Fit` / `Fill`** screen toggle for tall `20.5:9` phones
+  - True **quality selector** (`1080p`, `720p`, `480p`, `360p`) and **Safe HW / Software** decoder switcher
 - **Browse by Mood & Search:** Browse real **Trending**, **Shonen**, **Dark Fantasy**, **Sci-Fi**, **Isekai**, and **Action** anime powered by AniList, or search any title directly.
 - **Local Watch Log:** Automatically remembers your last watched episode and progress right on your phone.
 
@@ -85,7 +85,7 @@ If you are familiar with **[ani-cli](https://github.com/pystardust/ani-cli)** on
 | **App Framework** | **Flutter (Dart)** | Builds the native Android app and responsive mobile UI |
 | **Video Engine** | **`media_kit` (`libmpv`)** | Plays HLS streams smoothly with full-episode caching, external subtitles, and hardware/software decoding |
 | **Stream Finder** | **Direct HLS Mirror Racer** | Searches anime, gets episode lists, and races video mirrors in parallel (similar to how `ani-cli` works) |
-| **Metadata & Moods** | **AniList GraphQL API** | Loads HD cover art, banners, scores, synopses, and real genre/trending lists (cached 30 days) |
+| **Metadata & Moods** | **AniList GraphQL API** | Loads HD cover art, banners, synopses, and real genre/trending lists (cached 30 days) |
 | **Subtitles** | **Cinemeta + OpenSubtitles v3 + `.vtt`** | Automatically matches English Closed Captions and episode subtitles with no API key required |
 | **Local Storage** | **`shared_preferences` & `path_provider`** | Saves watch history, preferences, and local subtitle files on your device |
 
